@@ -1,0 +1,32 @@
+name: smart_sensor_app
+description: Smart Sensor App - Fingerprint, Shake Detection & Camera
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Fingerprint / Biometric Authentication
+  local_auth: ^2.1.8
+
+  # Accelerometer / Shake Detection
+  sensors_plus: ^4.0.2
+
+  # Camera
+  camera: ^0.10.5+9
+
+  # Path provider for saving photos
+  path_provider: ^2.1.2
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
